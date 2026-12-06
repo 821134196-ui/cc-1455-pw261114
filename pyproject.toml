@@ -1,0 +1,12 @@
+[project]
+name = "trial-engine"
+version = "0.1.0"
+description = "Local query engine with an early-terminating trial runner"
+requires-python = ">=3.11"
+
+[build-system]
+requires = ["setuptools>=66"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["trial_engine"]
